@@ -1,0 +1,90 @@
+
+        .single-product-item {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fff;
+            font-size: 13px;
+        }
+
+
+        .product-info {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-name {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .product-description {
+            color: #555;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            /* عدد السطور */
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            transition: all 0.3s ease;
+        }
+
+        .product-description.expanded {
+            -webkit-line-clamp: unset;
+            max-height: none;
+        }
+
+        .read-more {
+            cursor: pointer;
+            font-size: 11px;
+            color: #007bff;
+            display: none;
+            margin-top: 4px;
+        }
+
+        .product-price-section {
+            margin-top: auto;
+        }
+
+        .product-price {
+            font-size: 14px;
+            font-weight: bold;
+
+            color: #000;
+        }
+
+        .product-quantity-label {
+            font-size: 12px;
+            color: #777;
+            margin-top: 10px;
+        }
+
+        .product-quantity-value {
+            font-size: 14px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .product-actions {
+            margin-top: 10px;
+        }
+
+        .cart-btn {
+            width: 100%;
+            margin-bottom: 6px;
+            padding: 6px 10px;
+            font-size: 13px;
+        }
+
+        .product-actions .btn {
+            width: 48% !important ;
+            padding: 10px 20px;
+            font-size: 12px;
+            border-color: #F28123;
+        }
